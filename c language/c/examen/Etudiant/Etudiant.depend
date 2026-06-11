@@ -1,0 +1,37 @@
+# depslib dependency file v1.0
+1766051776 source:c:\users\amani\desktop\1er_ing\c\c_project\etudiant\main.c
+	<stdio.h>
+	<stdlib.h>
+	"pile_etudiant.c"
+	"file_etudiant.c"
+	"etudiant.c"
+	"traitement.c"
+
+1766051000 c:\users\amani\desktop\1er_ing\c\c_project\etudiant\pile_etudiant.c
+	<stdio.h>
+	"etudiant.h"
+	"pile_etudiant.h"
+
+1766047611 c:\users\amani\desktop\1er_ing\c\c_project\etudiant\etudiant.h
+
+1766050568 c:\users\amani\desktop\1er_ing\c\c_project\etudiant\pile_etudiant.h
+	"etudiant.h"
+
+1766051001 c:\users\amani\desktop\1er_ing\c\c_project\etudiant\file_etudiant.c
+	<stdio.h>
+	"etudiant.h"
+	"file_etudiant.h"
+
+1766050836 c:\users\amani\desktop\1er_ing\c\c_project\etudiant\file_etudiant.h
+	"etudiant.h"
+
+1766051751 c:\users\amani\desktop\1er_ing\c\c_project\etudiant\etudiant.c
+	<stdio.h>
+	<stdlib.h>
+	"etudiant.h"
+
+1766051167 c:\users\amani\desktop\1er_ing\c\c_project\etudiant\traitement.c
+	<stdio.h>
+	"pile_etudiant.h"
+	"file_etudiant.h"
+

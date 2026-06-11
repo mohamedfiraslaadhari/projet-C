@@ -1,0 +1,34 @@
+# depslib dependency file v1.0
+1766221173 source:c:\users\amani\desktop\1er_ing\c\c_project\document\document.c
+	<stdio.h>
+	<stdlib.h>
+	"document.h"
+
+1766219884 c:\users\amani\desktop\1er_ing\c\c_project\document\document.h
+
+1766224898 source:c:\users\amani\desktop\1er_ing\c\c_project\document\main.c
+	<stdio.h>
+	<stdlib.h>
+	"pile_document.c"
+	"file_document.c"
+	"traitement.c"
+
+1766224674 c:\users\amani\desktop\1er_ing\c\c_project\document\pile_document.c
+	<stdio.h>
+	"pile_document.h"
+
+1766224667 c:\users\amani\desktop\1er_ing\c\c_project\document\pile_document.h
+	"document.h"
+
+1766224861 c:\users\amani\desktop\1er_ing\c\c_project\document\file_document.c
+	<stdlib.h>
+	"file_document.h"
+
+1766224552 c:\users\amani\desktop\1er_ing\c\c_project\document\file_document.h
+	"document.h"
+
+1766224803 c:\users\amani\desktop\1er_ing\c\c_project\document\traitement.c
+	<stdio.h>
+	"file_document.h"
+	"pile_document.h"
+

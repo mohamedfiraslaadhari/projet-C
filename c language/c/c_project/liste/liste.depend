@@ -1,0 +1,31 @@
+# depslib dependency file v1.0
+1765618750 source:c:\users\amani\desktop\1er_ing\c\c_project\liste\main.c
+	<stdio.h>
+	"liste.c"
+	"pile.c"
+	"file.c"
+
+1765613853 c:\users\amani\desktop\1er_ing\c\c_project\liste\liste.c
+	<stdio.h>
+	<stdlib.h>
+	"liste.h"
+
+1765613596 c:\users\amani\desktop\1er_ing\c\c_project\liste\liste.h
+
+1765618511 c:\users\amani\desktop\1er_ing\c\c_project\liste\pile.c
+	<stdio.h>
+	<stdlib.h>
+	"pile.h"
+	"liste.h"
+
+1765616052 c:\users\amani\desktop\1er_ing\c\c_project\liste\pile.h
+
+1765618750 c:\users\amani\desktop\1er_ing\c\c_project\liste\file.c
+	<stdio.h>
+	<stdlib.h>
+	"file.h"
+	"liste.h"
+
+1765620961 c:\users\amani\desktop\1er_ing\c\c_project\liste\file.h
+	"liste.h"
+

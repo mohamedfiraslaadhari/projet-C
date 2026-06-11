@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1765467019 source:c:\users\amani\desktop\1er_ing\c\c_project\file\main.c
+	<stdio.h>
+	"file.c"
+
+1765464976 c:\users\amani\desktop\1er_ing\c\c_project\file\file.h
+
+1765467082 c:\users\amani\desktop\1er_ing\c\c_project\file\file.c
+	<stdio.h>
+	<stdlib.h>
+	"file.h"
+

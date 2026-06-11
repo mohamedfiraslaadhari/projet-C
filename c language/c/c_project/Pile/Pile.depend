@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1765025945 source:c:\users\amani\desktop\c_project\pile\main.c
+	<stdio.h>
+	"pile.h"
+
+1765025752 c:\users\amani\desktop\c_project\pile\pile.h
+
+1765026379 source:c:\users\amani\desktop\c_project\pile\pile.c
+	<stdio.h>
+	"pile.h"
+

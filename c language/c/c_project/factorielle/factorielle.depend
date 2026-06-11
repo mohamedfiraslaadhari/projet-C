@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1765278136 source:c:\users\amani\desktop\1er_ing\c\c_project\factorielle\main.c
+	<stdio.h>
+	<stdlib.h>
+
